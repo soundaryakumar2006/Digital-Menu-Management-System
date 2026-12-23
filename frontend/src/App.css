@@ -1,0 +1,188 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('Images/login3.jpeg');
+  
+  background-size: cover;
+}
+
+.login-box {
+  background: rgba(5, 3, 3, 0.2);
+  padding: 2rem;
+  border-radius: 10px; 
+  box-shadow: 0 0 10px rgba(214, 103, 103, 0.1);
+  width: 600px;
+}
+
+.login-box h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.buttons {
+  width: 100%;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  background: #5cb85c;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.buttons:hover {
+  background: #4cae4c;
+}
+
+.back {
+  width: 100%;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  background: #aa5555;
+  color: white;
+  margin-top: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.back:hover {
+  background: #f15151;
+}
+
+.reg{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('Images/reg.jpg');
+  background-size: cover;
+}
+
+.reg-box {
+  background: rgba(218, 205, 205, 0.5);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(214, 103, 103, 0.1);
+  width: 600px;
+
+ 
+}
+
+.header {
+	font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+	font-size: 3rem;
+	font-weight:  100px;
+	letter-spacing: 2px;
+	text-align: center;
+	color: #f35626;
+	background-image: -webkit-linear-gradient(92deg, #f35626, #feab3a);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	-webkit-animation: hue 10s infinite linear;
+}
+
+@-webkit-keyframes hue {
+  from {
+    -webkit-filter: hue-rotate(0deg);
+  }
+  to {
+    -webkit-filter: hue-rotate(-360deg);
+  }
+}
+
+.foodimage {
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent; /* Initially no border */
+}
+
+.foodimage:hover {
+  transform: scale(1); /* Zoom effect */
+  border-color: #e8ebe8; /* Border color change on hover */
+}
+.cardcss {
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent; /* Initially no border */
+}
+
+.cardcss:hover {
+  transform: scale(1.1); /* Zoom effect */
+  border-color: #f3fcf3; /* Border color change on hover */
+}
+
+.homeimage{
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent; /* Initially no border */
+}
+
+.homeimage:hover {
+  transform: scale(1.1); /* Zoom effect */
+  border-color: #84fc84; /* Border color change on hover */
+}
+
+
+.img-fixed {
+  width: 100%; /* Makes the image fill the width of the container */
+  height: 200px; /* Adjust to the desired height */
+  object-fit: cover; /* Ensures the image covers the area without distortion */
+  display: block; /* Ensures proper rendering as block element */
+}
+
+.animated-text {
+  color: #ffffff; /* White text for contrast */
+  font-size: 20px; /* Increase font size */
+  font-weight: bold; /* Bold text */
+  font-family: 'Verdana', sans-serif; /* Clean font style */
+  background-color: #5db95a; /* Tomato background for strong visibility */
+  padding: 10px 15px; /* Padding around text */
+  border-radius: 15px; /* Rounded edges for smoother design */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); /* Slight shadow to make text stand out */
+  border: 2px solid #ffffff; /* White border for contrast */
+  animation: glow 1.5s infinite alternate; /* Glowing animation effect */
+}
+
+/* Glowing effect */
+@keyframes glow {
+  0% {
+      box-shadow: 0 0 10px #fde400, 0 0 20px #71cc78, 0 0 30px #948df1;
+  }
+  100% {
+      box-shadow: 0 0 20px #f5e9e9, 0 0 30px #fff, 0 0 40px #fff;
+  }
+}
+.custom-navbar {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
+
+.navbar-brand {
+  font-size: 1.5rem; /* Adjust as needed */
+  font-weight: bold; /* Make brand text bold */
+}
+
+.nav-link {
+  font-size: 1rem; /* Adjust size as needed */
+  margin-left: 1rem; /* Space between links */
+  transition: color 0.3s; /* Smooth color transition */
+}
+
+.nav-link:hover {
+  color: #ffcc00; /* Highlight color on hover */
+}
